@@ -1,0 +1,3 @@
+# BukkitDemo configuration.
+# Warp locations are stored automatically under the 'warps' section.
+warps: {}

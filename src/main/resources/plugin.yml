@@ -1,0 +1,22 @@
+name: BukkitDemo
+version: '1.0'
+main: com.example.bukkitdemo.BukkitDemoPlugin
+api-version: '1.20'
+description: A minimal demo plugin covering core Bukkit API concepts.
+author: Example
+
+commands:
+  greet:
+    description: Greets the player.
+    usage: /greet [name]
+  setwarp:
+    description: Saves the player's current location as a named warp.
+    usage: /setwarp <name>
+  warp:
+    description: Teleports the player to a named warp.
+    usage: /warp <name>
+
+permissions:
+  bukkitdemo.warp.set:
+    description: Allows setting warps
+    default: op
