@@ -1,0 +1,6 @@
+# Global BedWars settings.
+lobby-countdown-seconds: 20
+respawn-delay-seconds: 5
+# Where players are sent after a match ends or when they /bw leave.
+# Set with /bw sethub.
+hub: null

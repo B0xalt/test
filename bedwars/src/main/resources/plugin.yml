@@ -1,0 +1,17 @@
+name: BedWars
+version: '1.0'
+main: com.example.bedwars.BedWarsPlugin
+api-version: '1.20'
+description: A BedWars minigame with an in-game GUI setup wizard.
+author: Example
+
+commands:
+  bedwars:
+    aliases: [bw]
+    description: BedWars admin and player commands.
+    usage: /bedwars <create|delete|setup|list|join|leave|sethub|start>
+
+permissions:
+  bedwars.admin:
+    description: Allows creating, deleting and setting up arenas.
+    default: op
